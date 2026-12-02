@@ -85,9 +85,10 @@ demo = gr.Interface(
 demo.launch(share=True)
 ```
 ### OUTPUT:
-![Uploading Jupyter Notebook with Samrin NER Demo.png…]()
-![Uploading Samrin’s Named Entity Recognition Notebook.png…]()
-![Uploading Samrin NER Interface Demo.png…]()
+<img width="1508" height="1043" alt="Jupyter Notebook with Samrin NER Demo" src="https://github.com/user-attachments/assets/d3f90d83-4526-4b4a-aaca-e1d7cd0b201a" />
+<img width="1565" height="1005" alt="Samrin’s Named Entity Recognition Notebook" src="https://github.com/user-attachments/assets/673f3bb1-42cc-41b5-9db1-546624c4f5a1" />
+<img width="1558" height="1010" alt="Samrin NER Interface Demo" src="https://github.com/user-attachments/assets/abbe139e-95ae-47d1-8038-3e212590138b" />
+
 
 ### RESULT:
 Thus, the Named Entity Recognition (NER) prototype was successfully designed and developed using the Hugging Face Transformers library and Gradio framework. The application identifies and classifies named entities such as Person, Location, and Organization from user-provided text and displays the results with confidence scores through an interactive interface.
